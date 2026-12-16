@@ -1,0 +1,522 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Privacy Policy — Fakrne (فكرني)</title>
+    <meta name="description" content="Privacy Policy for Fakrne (فكرني) - Prayer Times, Qibla Compass, Rakat Counter, and Health Helper. Complete transparency on data privacy and security.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary: #0F766E;
+            --primary-light: #14B8A6;
+            --primary-dark: #115E59;
+            --surface: #FFFFFF;
+            --background: #F8FAFC;
+            --text-main: #0F172A;
+            --text-muted: #475569;
+            --border: #E2E8F0;
+            --card-bg: #FFFFFF;
+            --badge-bg: #CCFBF1;
+            --badge-text: #0F766E;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+            background-color: var(--background);
+            color: var(--text-main);
+            line-height: 1.7;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        body.ar {
+            font-family: 'Cairo', -apple-system, BlinkMacSystemFont, sans-serif;
+            direction: rtl;
+        }
+
+        header {
+            background: linear-gradient(135deg, #0F766E 0%, #115E59 100%);
+            color: white;
+            padding: 3rem 1.5rem 2.5rem;
+            text-align: center;
+            position: relative;
+        }
+
+        .header-content {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .app-badge {
+            display: inline-block;
+            background: rgba(255, 255, 255, 0.2);
+            backdrop-filter: blur(10px);
+            padding: 0.35rem 1rem;
+            border-radius: 9999px;
+            font-size: 0.85rem;
+            font-weight: 600;
+            margin-bottom: 1rem;
+            letter-spacing: 0.05em;
+            text-transform: uppercase;
+        }
+
+        h1 {
+            font-size: 2.25rem;
+            font-weight: 800;
+            margin-bottom: 0.5rem;
+            letter-spacing: -0.02em;
+        }
+
+        .effective-date {
+            font-size: 0.95rem;
+            opacity: 0.85;
+            margin-top: 0.5rem;
+        }
+
+        .lang-switch-btn {
+            position: absolute;
+            top: 1.5rem;
+            right: 1.5rem;
+            background: rgba(255, 255, 255, 0.2);
+            color: white;
+            border: 1px solid rgba(255, 255, 255, 0.4);
+            padding: 0.4rem 1rem;
+            border-radius: 8px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.2s;
+            font-size: 0.9rem;
+        }
+
+        body.ar .lang-switch-btn {
+            right: auto;
+            left: 1.5rem;
+        }
+
+        .lang-switch-btn:hover {
+            background: white;
+            color: var(--primary);
+        }
+
+        main {
+            max-width: 860px;
+            margin: -1.5rem auto 4rem;
+            padding: 0 1.5rem;
+        }
+
+        .privacy-card {
+            background: var(--card-bg);
+            border-radius: 16px;
+            padding: 2.5rem;
+            box-shadow: 0 4px 20px -2px rgba(0, 0, 0, 0.05), 0 2px 6px -1px rgba(0, 0, 0, 0.02);
+            border: 1px solid var(--border);
+        }
+
+        .summary-box {
+            background: var(--badge-bg);
+            border: 1px solid rgba(15, 118, 110, 0.2);
+            border-radius: 12px;
+            padding: 1.25rem 1.5rem;
+            margin-bottom: 2.5rem;
+        }
+
+        .summary-box h3 {
+            color: var(--badge-text);
+            font-size: 1.1rem;
+            margin-bottom: 0.5rem;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        .summary-box ul {
+            list-style: none;
+            padding-left: 0;
+        }
+
+        .summary-box li {
+            position: relative;
+            padding-left: 1.5rem;
+            margin-bottom: 0.4rem;
+            font-size: 0.95rem;
+            color: #134E4A;
+        }
+
+        body.ar .summary-box li {
+            padding-left: 0;
+            padding-right: 1.5rem;
+        }
+
+        .summary-box li::before {
+            content: "✓";
+            position: absolute;
+            left: 0;
+            color: var(--primary);
+            font-weight: bold;
+        }
+
+        body.ar .summary-box li::before {
+            left: auto;
+            right: 0;
+        }
+
+        section {
+            margin-bottom: 2.5rem;
+        }
+
+        h2 {
+            font-size: 1.4rem;
+            color: var(--text-main);
+            margin-bottom: 0.85rem;
+            padding-bottom: 0.5rem;
+            border-bottom: 2px solid #F1F5F9;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        p {
+            color: var(--text-muted);
+            margin-bottom: 1rem;
+        }
+
+        ul, ol {
+            padding-left: 1.5rem;
+            margin-bottom: 1rem;
+            color: var(--text-muted);
+        }
+
+        body.ar ul, body.ar ol {
+            padding-left: 0;
+            padding-right: 1.5rem;
+        }
+
+        li {
+            margin-bottom: 0.5rem;
+        }
+
+        strong {
+            color: var(--text-main);
+        }
+
+        .highlight-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 1.5rem 0;
+            font-size: 0.95rem;
+        }
+
+        .highlight-table th, .highlight-table td {
+            border: 1px solid var(--border);
+            padding: 0.75rem 1rem;
+            text-align: left;
+        }
+
+        body.ar .highlight-table th, body.ar .highlight-table td {
+            text-align: right;
+        }
+
+        .highlight-table th {
+            background-color: #F8FAFC;
+            font-weight: 600;
+            color: var(--text-main);
+        }
+
+        footer {
+            text-align: center;
+            padding: 2rem 1.5rem;
+            color: var(--text-muted);
+            font-size: 0.9rem;
+            border-top: 1px solid var(--border);
+            background: white;
+        }
+
+        .contact-card {
+            background: #F8FAFC;
+            border-radius: 12px;
+            padding: 1.25rem 1.5rem;
+            border: 1px solid var(--border);
+            margin-top: 1rem;
+        }
+
+        .hidden {
+            display: none !important;
+        }
+
+        @media (max-width: 640px) {
+            h1 { font-size: 1.75rem; }
+            .privacy-card { padding: 1.5rem; }
+            .lang-switch-btn { position: static; margin-bottom: 1rem; display: inline-block; }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <button class="lang-switch-btn" onclick="toggleLanguage()" id="langBtn">العربية</button>
+        <div class="header-content">
+            <span class="app-badge">Fakrne (فكرني) Android App</span>
+            <h1 id="headerTitle">Privacy Policy</h1>
+            <p class="effective-date" id="headerDate">Effective Date: December 16, 2026 | Last Updated: Version 1.25.1</p>
+        </div>
+    </header>
+
+    <main>
+        <div class="privacy-card">
+
+            <!-- ================================================================= -->
+            <!-- ENGLISH VERSION                                                   -->
+            <!-- ================================================================= -->
+            <div id="content-en">
+                <div class="summary-box">
+                    <h3>🔒 Privacy Highlights at a Glance</h3>
+                    <ul>
+                        <li><strong>100% Offline-First Core</strong>: Your prayer logs, menstrual cycle data, and medicine cabinet are stored securely on your device (Room Database).</li>
+                        <li><strong>Zero Video/Photo Recording</strong>: Camera frame analysis for the automatic Rakat counter and pill-box expiration scanner occurs strictly in volatile device RAM. Zero frames or photos are saved to disk or uploaded to any server.</li>
+                        <li><strong>Ephemeral Location</strong>: Precise GPS location is used solely to compute local astronomical prayer times and Kaaba bearing. Location is never tracked in the background or shared with third parties.</li>
+                        <li><strong>Zero Advertisements & Zero User Profiling</strong>: Fakrne is completely free, contains zero ads, requires zero account logins, and does not sell or monetize user data.</li>
+                    </ul>
+                </div>
+
+                <section>
+                    <h2>1. Introduction</h2>
+                    <p>Welcome to <strong>Fakrne (فكرني)</strong> ("we", "our", or "the app"). This Privacy Policy explains how Fakrne collects, uses, processes, and protects your data when you use our mobile application on Android devices. We are committed to upholding the highest standards of transparency and protecting your privacy in compliance with Google Play Developer Program Policies, GDPR, and international data protection laws.</p>
+                </section>
+
+                <section>
+                    <h2>2. Sensitive Permissions & Data Collection</h2>
+                    <p>Fakrne requests specific hardware permissions exclusively to provide its core religious worship and personal wellness functionality. We adhere strictly to the principle of data minimization:</p>
+
+                    <table class="highlight-table">
+                        <thead>
+                            <tr>
+                                <th>Permission / Data</th>
+                                <th>Usage Purpose</th>
+                                <th>Storage & Sharing</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td><strong>Location (ACCESS_FINE_LOCATION, ACCESS_COARSE_LOCATION)</strong></td>
+                                <td>Calculates exact astronomical Islamic prayer schedules (Fajr, Dhuhr, Asr, Maghrib, Isha) and Kaaba Qibla compass azimuth.</td>
+                                <td><strong>Ephemeral</strong>. Processed locally in memory. Never saved to a remote server and never shared with third parties.</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Camera (CAMERA)</strong></td>
+                                <td>Used by on-device Google ML Kit computer vision to detect prostration posture (Qiyam, Ruku, Sujud) during prayer when placed on the prayer mat, and to read expiration dates via on-device OCR.</td>
+                                <td><strong>0% Recording / 0% Upload</strong>. Frames are analyzed in real-time RAM and discarded immediately. No images or videos are stored or transmitted.</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Hardware Sensors (Magnetometer, Accelerometer, Light, Proximity)</strong></td>
+                                <td>Operates the 2.5D Qibla Compass orientation and Mat Mode prostration shadow occlusion.</td>
+                                <td><strong>Strictly Local</strong>. Sensor streams are processed live in device memory and terminate as soon as the tool is closed.</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Exact Alarms (SCHEDULE_EXACT_ALARM, USE_EXACT_ALARM)</strong></td>
+                                <td>Schedules punctual Adhan notifications and critical prescription dose reminders.</td>
+                                <td>Stored locally on-device in Android's AlarmManager.</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Health & Cycle Records (Room Database)</strong></td>
+                                <td>Maintains personal home pharmacy inventory, taken doses, menstrual cycle dates, and Ramadan Qada' fasting make-ups.</td>
+                                <td><strong>100% Local</strong>. Encrypted inside your phone's internal storage sandbox. Never transmitted without your manual export.</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </section>
+
+                <section>
+                    <h2>3. Third-Party Services & Network Interactions</h2>
+                    <p>Fakrne performs minimal, purpose-specific network requests:</p>
+                    <ul>
+                        <li><strong>Aladhan API (Public Astronomical Endpoint)</strong>: Used optionally to fetch localized prayer schedules when offline calculation is refreshed. No personal identifiers or account details are transmitted.</li>
+                        <li><strong>Clinical Pharmacology & OpenFDA API</strong>: Used to verify generic chemical interactions and drug monographs.</li>
+                        <li><strong>Google Firebase Realtime Database (Voluntary Feedback & Bug Reporting)</strong>: If and only if you explicitly choose to submit a bug report or suggestion via <em>Settings &rarr; Feedback & Bug Reports</em>, your report message, category, device model, Android OS version, and an optional 800px downscaled screenshot are securely transmitted over HTTPS to our Firebase endpoint (<code>https://fakrne-default-rtdb.europe-west1.firebasedatabase.app</code>). This data is used solely by our engineering team to triage issues and send developer replies back to your in-app inbox. You can submit reports completely anonymously with an auto-generated client ID.</li>
+                    </ul>
+                </section>
+
+                <section>
+                    <h2>4. Data Retention, Security & Deletion Rights</h2>
+                    <p>Because Fakrne operates on an offline-first architecture, you maintain absolute control over your information:</p>
+                    <ul>
+                        <li><strong>Data Retention</strong>: All prayer records, medication logs, and cycle history remain on your device until you choose to delete them.</li>
+                        <li><strong>Right to Erasure (Data Deletion)</strong>: You can permanently erase all application records at any time by clearing the app data via <em>Android Settings &rarr; Apps &rarr; Fakrne &rarr; Storage &rarr; Clear Data</em> or by uninstalling the application.</li>
+                        <li><strong>Data Encryption in Transit</strong>: All outbound network communications (API requests and voluntary feedback submissions) strictly enforce modern HTTPS / TLS 1.3 encryption.</li>
+                    </ul>
+                </section>
+
+                <section>
+                    <h2>5. Children's Privacy (COPPA Compliance)</h2>
+                    <p>Fakrne is designed for a general audience aged 13 and older. We do not knowingly solicit or collect personal information from children under the age of 13. If we discover that a child under 13 has provided us with personal data, we will immediately delete such information from our records.</p>
+                </section>
+
+                <section>
+                    <h2>6. Updates to this Privacy Policy</h2>
+                    <p>We may periodically update this Privacy Policy to reflect app enhancements, Android platform updates, or regulatory changes. Any modifications will be posted directly to this public URL with an updated effective date. We encourage users to review this page periodically.</p>
+                </section>
+
+                <section>
+                    <h2>7. Developer Contact Information</h2>
+                    <p>If you have any questions, feedback, or privacy-related requests, please contact the developer directly:</p>
+                    <div class="contact-card">
+                        <p><strong>Developer & Architect</strong>: Khalid Diaa (خالد ضياء)</p>
+                        <p><strong>Email</strong>: <a href="mailto:shendoo2020@gmail.com" style="color: var(--primary); font-weight: 600;">shendoo2020@gmail.com</a></p>
+                        <p><strong>Open Source Repository</strong>: <a href="https://github.com/shendoo2020/Fakrne" target="_blank" rel="noopener noreferrer" style="color: var(--primary); font-weight: 600;">github.com/shendoo2020/Fakrne</a></p>
+                        <p><strong>Country of Origin</strong>: Cairo, Egypt</p>
+                    </div>
+                </section>
+            </div>
+
+            <!-- ================================================================= -->
+            <!-- ARABIC VERSION                                                    -->
+            <!-- ================================================================= -->
+            <div id="content-ar" class="hidden">
+                <div class="summary-box">
+                    <h3>🔒 أهم مبادئ الخصوصية والأمان بإيجاز</h3>
+                    <ul>
+                        <li><strong>تطبيق محلي بالكامل (Offline-First)</strong>: جميع بياناتك وسجلات صلواتك وصيدليتك المنزلية ومتابعة دورتكِ الشهرية محفوظة بأمان تام على جهازكِ فقط (قاعدة بيانات Room).</li>
+                        <li><strong>عدم تسجيل أو حفظ أي صور أو فيديو إطلاقاً</strong>: معالجة الكاميرا في عداد الركعات التلقائي وماسح تواريخ الأدوية تتم بصورة حية داخل الذاكرة المؤقتة (RAM) للجهاز، ولا يتم حفظ أي إطار أو صورة على الهاتف أو رفعها لأي خادم.</li>
+                        <li><strong>الموقع الجغرافي المؤقت</strong>: يُستخدم موقع GPS حصرياً لحساب المواقيت الفلكية الدقيقة للصلوات الخمس واتجاه القبلة، ولا يتم تتبع الموقع في الخلفية أو مشاركته مع أي جهة خارجية.</li>
+                        <li><strong>بدون إعلانات وبدون أي تتبع تجاري</strong>: تطبيق فكرني مجاني بالكامل ١٠٠٪، لا يحتوي على إعلانات، لا يتطلب تسجيل حساب، ولا يقوم ببيع أو تسييل بيانات المستخدمين.</li>
+                    </ul>
+                </div>
+
+                <section>
+                    <h2>١. مقدمة عامة</h2>
+                    <p>أهلاً بك في تطبيق <strong>فكرني (Fakrne)</strong>. توضح سياسة الخصوصية هذه كيفية تعامل التطبيق مع بياناتك وحمايتها عند استخدام التطبيق على أجهزة أندرويد. نلتزم بأعلى معايير الشفافية والأمان والامتثال الصارم لسياسات مطوري Google Play وقوانين حماية البيانات العامة (GDPR).</p>
+                </section>
+
+                <section>
+                    <h2>٢. الأذونات الحساسة والبيانات التي يتم التعامل معها</h2>
+                    <p>يطلب تطبيق فكرني أذونات أجهزة محددة حصرياً لتقديم وظائف العبادة الإسلامية والرعاية الصحية الأساسية، ملتزماً بمبدأ الحد الأدنى من البيانات:</p>
+
+                    <table class="highlight-table">
+                        <thead>
+                            <tr>
+                                <th>الإذن / نوع البيانات</th>
+                                <th>الغرض من الاستخدام</th>
+                                <th>التخزين والمشاركة</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td><strong>الموقع الجغرافي (ACCESS_FINE_LOCATION)</strong></td>
+                                <td>حساب المواقيت الفلكية للصلوات الخمس (الفجر، الشروق، الظهر، العصر، المغرب، العشاء) وتحديد زاوية القبلة للكعبة المشرفة بدقة.</td>
+                                <td><strong>مؤقت في الذاكرة</strong>. يُعالج محلياً فقط ولا يُرسل لأي خادم ولا يُشارك مع أي طرف خارجي.</td>
+                            </tr>
+                            <tr>
+                                <td><strong>الكاميرا (CAMERA)</strong></td>
+                                <td>تُستخدم عبر تقنيات الرؤية الحاسوبية على الجهاز (Google ML Kit) لاكتشاف وضعيات الصلاة (القيام، الركوع، السجود) تلقائياً، وقراءة تاريخ صلاحية الأدوية عبر التعرف الضوئي على النصوص (OCR).</td>
+                                <td><strong>صفر تسجيل / صفر رفع</strong>. تُعالج الإطارات حياً في الذاكرة اللحظية (RAM) وتُحذف فوراً. لا يتم التقاط أو تخزين أي صور أو فيديو.</td>
+                            </tr>
+                            <tr>
+                                <td><strong>مستشعرات الحركة والضوء (Sensors)</strong></td>
+                                <td>تشغيل بوصلة القبلة المتطورة واستشعار ظل الجسد أثناء السجود في وضع السجادة.</td>
+                                <td><strong>محلي تماماً</strong>. تعمل المستشعرات لحظياً وتتوقف فور إغلاق الأداة.</td>
+                            </tr>
+                            <tr>
+                                <td><strong>المنبهات الدقيقة (SCHEDULE_EXACT_ALARM)</strong></td>
+                                <td>إطلاق تنبيهات الأذان والتنبيهات المسبقة ومواعيد الجرعات الدوائية في أوقاتها المحددة تماماً.</td>
+                                <td>مُخزنة محلياً في نظام التنبيهات المدمج بهاتفك.</td>
+                            </tr>
+                            <tr>
+                                <td><strong>السجلات الصحية ومتابعة الدورة (Room Database)</strong></td>
+                                <td>حفظ قائمة الأدوية بالمنزل، الجرعات المتناولة، وتواريخ الدورة الشهرية وفقه الطهارة وصيام القضاء.</td>
+                                <td><strong>محلي ١٠٠٪</strong>. مشفرة داخل المساحة الآمنة لتطبيقك ولا تخرج من هاتفك إطلاقاً.</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </section>
+
+                <section>
+                    <h2>٣. الخدمات الخارجية والاتصال بالإنترنت</h2>
+                    <p>يقوم تطبيق فكرني باتصالات شبكية محدودة للغاية ومحصورة في الآتي:</p>
+                    <ul>
+                        <li><strong>واجهة مواقيت الصلاة الفلكية (Aladhan API)</strong>: تُستخدم لتحديث جداول مواقيت الصلاة جغرافياً عند الحاجة دون إرسال أي بيانات تعريفية.</li>
+                        <li><strong>قواعد بيانات الأدوية السريرية المفتوحة (OpenFDA)</strong>: للتحقق من التداخلات الدوائية للمواد الفعالة.</li>
+                        <li><strong>قاعدة بيانات الدعم الفني والملاحظات (Firebase Realtime Database)</strong>: فقط في حال اخترت طوعياً إرسال تقرير خطأ أو مقترح من خلال <em>الإعدادات &larr; الملاحظات والإبلاغ عن مشكلة</em>، يتم إرسال نص رسالتك ونوع المشكلة وطراز الجهاز وإصدار أندرويد مع لقطة شاشة مصغرة اختيارية (بدقة 800 بكسل) عبر بروتوكول HTTPS المشفر إلى خادمنا (<code>https://fakrne-default-rtdb.europe-west1.firebasedatabase.app</code>). تُستخدم هذه البيانات حصرياً بواسطة المطور لحل المشكلات والرد على استفسارك داخل التطبيق، ويتم إنشاؤها بهوية مجهولة تماماً.</li>
+                    </ul>
+                </section>
+
+                <section>
+                    <h2>٤. أمان البيانات وحق الحذف الشامل</h2>
+                    <p>نظراً لأن التطبيق يعمل محلياً، فإنك تتمتع بالتحكم المطلق في بياناتك:</p>
+                    <ul>
+                        <li><strong>فترة الاحتفاظ بالبيانات</strong>: تظل جميع السجلات في جهازك طالما التطبيق مثبت، ولا يتم رفعها لأي مكان.</li>
+                        <li><strong>حق الحذف الفوري</strong>: يمكنك مسح جميع بيانات التطبيق نهائياً في أي وقت عبر <em>إعدادات الهاتف &larr; التطبيقات &larr; فكرني &larr; التخزين &larr; مسح البيانات</em> أو بحذف التطبيق من هاتفك.</li>
+                        <li><strong>التشفير أثناء النقل</strong>: جميع الاتصالات بالإنترنت (تحديث المواقيت أو إرسال الملاحظات الاختيارية) مشفرة بالكامل بتقنية HTTPS / TLS 1.3 الحديثة.</li>
+                    </ul>
+                </section>
+
+                <section>
+                    <h2>٥. خصوصية الأطفال (COPPA)</h2>
+                    <p>تطبيق فكرني موجه للجمهور العام بعمر ١٣ عاماً فما فوق. نحن لا نجمع أو نطلب أي بيانات من الأطفال دون سن ١٣ عاماً عن قصد، وإذا تبيّن لنا تقديم أي بيانات من طفل دون هذا السن سيتم حذفها فوراً.</p>
+                </section>
+
+                <section>
+                    <h2>٦. التعديلات على سياسة الخصوصية</h2>
+                    <p>قد نقوم بتحديث سياسة الخصوصية هذه دورياً بما يتوافق مع التحديثات التقنية والقانونية لمنصة Google Play. سيتم نشر أي تحديث على هذا الرابط العام مع تحديث تاريخ السريان.</p>
+                </section>
+
+                <section>
+                    <h2>٧. معلومات التواصل مع المطور</h2>
+                    <p>لأي استفسارات أو ملاحظات بخصوص الخصوصية وأمان التطبيق، يُسعدنا تواصلك مع المطور مباشرة:</p>
+                    <div class="contact-card">
+                        <p><strong>المطور ومهندس التطبيق</strong>: خالد ضياء (Khalid Diaa)</p>
+                        <p><strong>البريد الإلكتروني</strong>: <a href="mailto:shendoo2020@gmail.com" style="color: var(--primary); font-weight: 600;">shendoo2020@gmail.com</a></p>
+                        <p><strong>مستودع المشروع المفتوح</strong>: <a href="https://github.com/shendoo2020/Fakrne" target="_blank" rel="noopener noreferrer" style="color: var(--primary); font-weight: 600;">github.com/shendoo2020/Fakrne</a></p>
+                        <p><strong>بلد المنشأ</strong>: القاهرة، مصر (Cairo, Egypt)</p>
+                    </div>
+                </section>
+            </div>
+
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Fakrne (فكرني) — All Rights Reserved. Built with care by Khalid Diaa.</p>
+    </footer>
+
+    <script>
+        let currentLang = 'en';
+
+        function toggleLanguage() {
+            const enContent = document.getElementById('content-en');
+            const arContent = document.getElementById('content-ar');
+            const langBtn = document.getElementById('langBtn');
+            const headerTitle = document.getElementById('headerTitle');
+            const headerDate = document.getElementById('headerDate');
+
+            if (currentLang === 'en') {
+                currentLang = 'ar';
+                document.body.classList.add('ar');
+                document.documentElement.setAttribute('dir', 'rtl');
+                document.documentElement.setAttribute('lang', 'ar');
+                enContent.classList.add('hidden');
+                arContent.classList.remove('hidden');
+                langBtn.textContent = 'English';
+                headerTitle.textContent = 'سياسة الخصوصية';
+                headerDate.textContent = 'تاريخ السريان: ١٦ ديسمبر ٢٠٢٦ | آخر تحديث: الإصدار 1.25.1';
+            } else {
+                currentLang = 'en';
+                document.body.classList.remove('ar');
+                document.documentElement.setAttribute('dir', 'ltr');
+                document.documentElement.setAttribute('lang', 'en');
+                arContent.classList.add('hidden');
+                enContent.classList.remove('hidden');
+                langBtn.textContent = 'العربية';
+                headerTitle.textContent = 'Privacy Policy';
+                headerDate.textContent = 'Effective Date: December 16, 2026 | Last Updated: Version 1.25.1';
+            }
+        }
+    </script>
+</body>
+</html>
