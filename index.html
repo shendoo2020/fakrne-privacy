@@ -279,8 +279,8 @@
                 <div class="summary-box">
                     <h3>🔒 Privacy Highlights at a Glance</h3>
                     <ul>
-                        <li><strong>100% Offline-First Core</strong>: Your prayer logs, menstrual cycle data, and medicine cabinet are stored securely on your device (Room Database). No records or telemetry are transmitted to any server unless you explicitly and voluntarily choose to report an issue or bug, during which you may choose to attach diagnostic logs, active tool context, or screen captures to assist the developer in troubleshooting.</li>
-                        <li><strong>Zero Video/Photo Recording</strong>: Camera frame analysis for the automatic Rakat counter and pill-box expiration scanner occurs strictly in volatile device RAM. Zero frames or photos are saved to disk or uploaded to any server.</li>
+                        <li><strong>100% Offline-First Core</strong>: Your prayer logs, menstrual cycle data, and daily cabinet supplies are stored securely on your device (Room Database). No records or telemetry are transmitted to any server unless you explicitly and voluntarily choose to report an issue or bug, during which you may choose to attach diagnostic logs, active tool context, or screen captures to assist the developer in troubleshooting.</li>
+                        <li><strong>Zero Video/Photo Recording</strong>: Camera frame analysis for the automatic Rakat counter and package expiration scanner occurs strictly in volatile device RAM. Zero frames or photos are saved to disk or uploaded to any server.</li>
                         <li><strong>Ephemeral Location</strong>: Precise GPS location is used solely to compute local astronomical prayer times and Kaaba bearing. Location is never tracked in the background or shared with third parties.</li>
                         <li><strong>Zero Advertisements & Zero User Profiling</strong>: Fakrne is completely free, contains zero ads, requires zero account logins, and does not sell or monetize user data.</li>
                     </ul>
@@ -311,7 +311,7 @@
                             </tr>
                             <tr>
                                 <td><strong>Camera (CAMERA)</strong></td>
-                                <td>Used by on-device Google ML Kit computer vision to detect prostration posture (Qiyam, Ruku, Sujud) during prayer when placed on the prayer mat, and to read expiration dates via on-device OCR.</td>
+                                <td>Used by on-device Google ML Kit computer vision to detect prostration posture (Qiyam, Ruku, Sujud) during prayer when placed on the prayer mat, and to read expiration dates on packaging via on-device OCR.</td>
                                 <td><strong>0% Recording / 0% Upload</strong>. Frames are analyzed in real-time RAM and discarded immediately. No images or videos are stored or transmitted.</td>
                             </tr>
                             <tr>
@@ -321,12 +321,12 @@
                             </tr>
                             <tr>
                                 <td><strong>Exact Alarms (SCHEDULE_EXACT_ALARM, USE_EXACT_ALARM)</strong></td>
-                                <td>Schedules punctual Adhan notifications and critical prescription dose reminders.</td>
+                                <td>Schedules punctual Adhan notifications and scheduled daily routine habit reminders.</td>
                                 <td>Stored locally on-device in Android's AlarmManager.</td>
                             </tr>
                             <tr>
-                                <td><strong>Health & Cycle Records (Room Database)</strong></td>
-                                <td>Maintains personal home pharmacy inventory, taken doses, menstrual cycle dates, and Ramadan Qada' fasting make-ups.</td>
+                                <td><strong>Wellness & Cycle Records (Room Database)</strong></td>
+                                <td>Maintains personal home cabinet supplies, habit check-offs, menstrual cycle dates, and Ramadan Qada' fasting make-ups.</td>
                                 <td><strong>Strictly Local (Shared Only Upon User Bug Report)</strong>. Saved securely on-device. When reporting an issue via in-app feedback, users may voluntarily attach recent sensor telemetry and diagnostics to help resolve technical issues.</td>
                             </tr>
                         </tbody>
@@ -382,8 +382,8 @@
                 <div class="summary-box">
                     <h3>🔒 أهم مبادئ الخصوصية والأمان بإيجاز</h3>
                     <ul>
-                        <li><strong>تطبيق محلي بالكامل (Offline-First)</strong>: جميع بياناتك وسجلات صلواتك وصيدليتك المنزلية ومتابعة دورتكِ الشهرية محفوظة بأمان تام على جهازكِ فقط (قاعدة بيانات Room). لا يتم مشاركة أي سجلات مع أي خادم إلا في حال قمتِ طوعياً بالإبلاغ عن مشكلة فنية واختيار إرفاق بيانات تشخيص المستشعرات أو لقطة الشاشة لمساعدة المطور في فحص المشكلة وحلها.</li>
-                        <li><strong>عدم تسجيل أو حفظ أي صور أو فيديو إطلاقاً</strong>: معالجة الكاميرا في عداد الركعات التلقائي وماسح تواريخ الأدوية تتم بصورة حية داخل الذاكرة المؤقتة (RAM) للجهاز، ولا يتم حفظ أي إطار أو صورة على الهاتف أو رفعها لأي خادم.</li>
+                        <li><strong>تطبيق محلي بالكامل (Offline-First)</strong>: جميع بياناتك وسجلات صلواتك ومستلزمات خزانتك المنزلية ومتابعة دورتكِ الشهرية محفوظة بأمان تام على جهازكِ فقط (قاعدة بيانات Room). لا يتم مشاركة أي سجلات مع أي خادم إلا في حال قمتِ طوعياً بالإبلاغ عن مشكلة فنية واختيار إرفاق بيانات تشخيص المستشعرات أو لقطة الشاشة لمساعدة المطور في فحص المشكلة وحلها.</li>
+                        <li><strong>عدم تسجيل أو حفظ أي صور أو فيديو إطلاقاً</strong>: معالجة الكاميرا في عداد الركعات التلقائي وماسح تواريخ العبوات تتم بصورة حية داخل الذاكرة المؤقتة (RAM) للجهاز، ولا يتم حفظ أي إطار أو صورة على الهاتف أو رفعها لأي خادم.</li>
                         <li><strong>الموقع الجغرافي المؤقت</strong>: يُستخدم موقع GPS حصرياً لحساب المواقيت الفلكية الدقيقة للصلوات الخمس واتجاه القبلة، ولا يتم تتبع الموقع في الخلفية أو مشاركته مع أي جهة خارجية.</li>
                         <li><strong>بدون إعلانات وبدون أي تتبع تجاري</strong>: تطبيق فكرني مجاني بالكامل ١٠٠٪، لا يحتوي على إعلانات، لا يتطلب تسجيل حساب، ولا يقوم ببيع أو تسييل بيانات المستخدمين.</li>
                     </ul>
@@ -396,7 +396,7 @@
 
                 <section>
                     <h2>٢. الأذونات الحساسة والبيانات التي يتم التعامل معها</h2>
-                    <p>يطلب تطبيق فكرني أذونات أجهزة محددة حصرياً لتقديم وظائف العبادة الإسلامية والرعاية الصحية الأساسية، ملتزماً بمبدأ الحد الأدنى من البيانات:</p>
+                    <p>يطلب تطبيق فكرني أذونات أجهزة محددة حصرياً لتقديم وظائف العبادة الإسلامية والعادات اليومية وتنظيم المستلزمات الأساسية، ملتزماً بمبدأ الحد الأدنى من البيانات:</p>
 
                     <table class="highlight-table">
                         <thead>
@@ -414,7 +414,7 @@
                             </tr>
                             <tr>
                                 <td><strong>الكاميرا (CAMERA)</strong></td>
-                                <td>تُستخدم عبر تقنيات الرؤية الحاسوبية على الجهاز (Google ML Kit) لاكتشاف وضعيات الصلاة (القيام، الركوع، السجود) تلقائياً، وقراءة تاريخ صلاحية الأدوية عبر التعرف الضوئي على النصوص (OCR).</td>
+                                <td>تُستخدم عبر تقنيات الرؤية الحاسوبية على الجهاز (Google ML Kit) لاكتشاف وضعيات الصلاة (القيام، الركوع، السجود) تلقائياً، وقراءة تاريخ صلاحية العبوات عبر التعرف الضوئي على النصوص (OCR).</td>
                                 <td><strong>صفر تسجيل / صفر رفع</strong>. تُعالج الإطارات حياً في الذاكرة اللحظية (RAM) وتُحذف فوراً. لا يتم التقاط أو تخزين أي صور أو فيديو.</td>
                             </tr>
                             <tr>
@@ -424,12 +424,12 @@
                             </tr>
                             <tr>
                                 <td><strong>المنبهات الدقيقة (SCHEDULE_EXACT_ALARM)</strong></td>
-                                <td>إطلاق تنبيهات الأذان والتنبيهات المسبقة ومواعيد الجرعات الدوائية في أوقاتها المحددة تماماً.</td>
+                                <td>إطلاق تنبيهات الأذان والتنبيهات المسبقة ومواعيد التذكير بالعادات اليومية في أوقاتها المحددة تماماً.</td>
                                 <td>مُخزنة محلياً في نظام التنبيهات المدمج بهاتفك.</td>
                             </tr>
                             <tr>
-                                <td><strong>السجلات الصحية ومتابعة الدورة (Room Database)</strong></td>
-                                <td>حفظ قائمة الأدوية بالمنزل، الجرعات المتناولة، وتواريخ الدورة الشهرية وفقه الطهارة وصيام القضاء.</td>
+                                <td><strong>سجلات العادات ومتابعة الدورة (Room Database)</strong></td>
+                                <td>حفظ قائمة المستلزمات والفيتامينات بالمنزل، المهام اليومية المؤكدة، وتواريخ الدورة الشهرية وفقه الطهارة وصيام القضاء.</td>
                                 <td><strong>محلي تماماً (يُشارك فقط عند إبلاغ المستخدم عن مشكلة)</strong>. مشفرة ومحفوظة على جهازك. عند قيامك بالإبلاغ عن مشكلة فنية، يمكنك طوعياً إرفاق بيانات تشخيص المستشعرات لمساعدة المطور في معالجة العطل.</td>
                             </tr>
                         </tbody>
